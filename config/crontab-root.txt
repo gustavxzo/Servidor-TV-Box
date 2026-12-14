@@ -1,2 +1,0 @@
-# crontab -e (como root)
-@reboot sleep 10 && nmcli connection up "Servidor"
